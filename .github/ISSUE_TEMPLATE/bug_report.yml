@@ -1,0 +1,41 @@
+name: Bug report
+description: Something didn't work
+labels: [bug]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - A download failed
+        - Wrong quality or format
+        - No sound or no video in the file
+        - Thumbnail or title is wrong
+        - The app crashed or froze
+        - Looks wrong or is hard to use
+        - Settings or themes
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: The link (leave out anything private)
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Snag version and macOS version
+      placeholder: "Snag 1.0.0, macOS 14.5"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Technical details
+      description: Paste what "Report a problem" copied, or the red error text.
+      render: text
